@@ -2,7 +2,7 @@ function blender(fruit) {
     console.log('i make', fruit + ' juice.')
 }
 
-// blender('Mango');
+blender('Mango');
 
 
 const num1 = 500;
